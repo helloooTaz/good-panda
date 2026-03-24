@@ -15,7 +15,6 @@
 .container {
   width: 80%;
   margin: 0 auto;
-  
 }
 
 header {
@@ -201,7 +200,7 @@ header {
 }
 .item-card img {
   max-height: 170px;
-  object-fit: cover;
+  object-fit: scale-down;
 }
 
 /* Newsletter */
@@ -215,13 +214,12 @@ header {
   width: 100%;
   max-width: 635px;
   margin: 0 auto 1rem;
-
 }
 
 #email {
   width: 70%;
-  /* max-width: 478px; */
-  /* height: 100%; */
+  height: 47px;
+  padding-left: 20px;
 }
 
 button {
